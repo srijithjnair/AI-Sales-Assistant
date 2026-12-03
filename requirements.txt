@@ -1,0 +1,35 @@
+fastapi
+uvicorn[standard]
+
+pydantic
+python-dotenv
+email-validator
+
+langchain
+langchain-core
+langchain-ollama
+langchain-community
+langchain-text-splitters
+
+langgraph
+langgraph-checkpoint-sqlite
+aiosqlite
+
+ag-ui-protocol==1.0.0
+utcp
+utcp-http>=1.1.4
+aiohttp
+
+mcp[cli]>=2,<3
+
+a2a-sdk[fastapi]==1.3.0
+
+
+#uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
+#python -m app.mcp.crm_server
+#uvicorn app.a2a.followup_server:app --host 127.0.0.1 --port 8002
+
+#cd frontend
+# npm install
+# npm run dev
+

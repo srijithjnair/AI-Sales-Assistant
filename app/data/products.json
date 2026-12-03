@@ -1,0 +1,92 @@
+[
+  {
+    "sku": "BB-001",
+    "name": "Ergonomic Task Chair",
+    "category": "Seating",
+    "description": "Category: Seating. Adjustable ergonomic office chair with breathable mesh back, adjustable seat height, lumbar support, tilt tension and adjustable armrests. Suitable for daily desk work and shared workstations.",
+    "price": "8499.00",
+    "stock_quantity": 24,
+    "is_active": true
+  },
+  {
+    "sku": "BB-002",
+    "name": "Executive Mesh Chair",
+    "category": "Seating",
+    "description": "Category: Seating. High-back executive chair with breathable mesh, padded seat, headrest, adjustable lumbar support, tilt and height adjustment. Suitable for managers and private offices.",
+    "price": "12999.00",
+    "stock_quantity": 10,
+    "is_active": true
+  },
+  {
+    "sku": "BB-003",
+    "name": "Electric Height-Adjustable Desk",
+    "category": "Desks",
+    "description": "Category: Desks. Electric sit-stand desk with a 1200 x 600 mm work surface, powered height adjustment and memory presets. Suitable for ergonomic workstations and hybrid offices.",
+    "price": "28500.00",
+    "stock_quantity": 7,
+    "is_active": true
+  },
+  {
+    "sku": "BB-004",
+    "name": "Fixed Office Desk",
+    "category": "Desks",
+    "description": "Category: Desks. Fixed-height office desk with a 1400 x 700 mm work surface, durable laminated top and powder-coated steel frame. Suitable for standard employee workstations and team office layouts.",
+    "price": "14500.00",
+    "stock_quantity": 16,
+    "is_active": true
+  },
+  {
+    "sku": "BB-005",
+    "name": "Two-Door Steel Filing Cabinet",
+    "category": "Storage",
+    "description": "Category: Storage. Lockable two-door steel filing cabinet with adjustable internal shelving. Suitable for storing office files, stationery and shared administrative supplies.",
+    "price": "11250.00",
+    "stock_quantity": 12,
+    "is_active": true
+  },
+  {
+    "sku": "BB-006",
+    "name": "Four-Shelf Storage Bookcase",
+    "category": "Storage",
+    "description": "Category: Storage. Four-shelf office bookcase for binders, reference books, display items and general office storage. Suitable for work areas, meeting rooms and reception spaces.",
+    "price": "8750.00",
+    "stock_quantity": 9,
+    "is_active": true
+  },
+  {
+    "sku": "BB-007",
+    "name": "Six-Person Conference Table",
+    "category": "Meeting Room",
+    "description": "Category: Meeting Room. Rectangular conference table designed for six people, with a durable tabletop and a central cable-management opening. Suitable for small meeting rooms and collaboration spaces.",
+    "price": "32000.00",
+    "stock_quantity": 4,
+    "is_active": true
+  },
+  {
+    "sku": "BB-008",
+    "name": "Adjustable LED Desk Lamp",
+    "category": "Office Equipment",
+    "description": "Category: Office Equipment. Adjustable LED desk lamp with a movable arm and selectable brightness levels. Suitable for focused desk work, reading and individual workstations.",
+    "price": "1499.00",
+    "stock_quantity": 40,
+    "is_active": true
+  },
+  {
+    "sku": "BB-009",
+    "name": "Mobile Pedestal Drawer Unit",
+    "category": "Storage",
+    "description": "Compact mobile office pedestal with three drawers, lockable storage and smooth-rolling castors. Suitable for desks and individual workstations.",
+    "price": "6499.00",
+    "stock_quantity": 8,
+    "is_active": true
+  },
+  {
+    "sku": "BB-010",
+    "name": "Dual Monitor Arm",
+    "category": "Office Equipment",
+    "description": "Adjustable dual-monitor desk-mounted arm with flexible positioning and cable management. Suitable for ergonomic multi-screen workstations.",
+    "price": "3999.00",
+    "stock_quantity": 12,
+    "is_active": true
+  }
+]
